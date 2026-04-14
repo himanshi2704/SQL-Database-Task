@@ -33,7 +33,7 @@ INSERT INTO Departments VALUES
 (102, 'IT', 'Mumbai'),
 (103, 'Finance', 'Bangalore');
 
--- 🔹 BASIC QUERIES
+--  BASIC QUERIES
 
 SELECT * FROM Employees;
 
@@ -45,7 +45,7 @@ SELECT * FROM Employees WHERE Salary > 40000;
 
 SELECT COUNT(*) FROM Employees;
 
--- 🔹 INTERMEDIATE
+--  INTERMEDIATE
 
 SELECT * FROM Employees ORDER BY Salary DESC;
 
@@ -57,7 +57,7 @@ SELECT * FROM Employees WHERE Name LIKE 'R%';
 
 SELECT * FROM Employees WHERE City IN ('Delhi', 'Mumbai');
 
--- 🔹 JOINS
+--  JOINS
 
 SELECT E.Name, E.Department, D.Location
 FROM Employees E
@@ -70,7 +70,7 @@ JOIN Departments D
 ON E.Department = D.Department
 WHERE D.Department = 'Finance';
 
--- 🔹 AGGREGATES
+--  AGGREGATES
 
 SELECT Department, COUNT(*) FROM Employees GROUP BY Department;
 
@@ -85,7 +85,7 @@ GROUP BY Department
 ORDER BY AvgSalary DESC
 LIMIT 1;
 
--- 🔹 ADVANCED
+--  ADVANCED
 
 -- Second Highest Salary
 SELECT MAX(Salary) 
